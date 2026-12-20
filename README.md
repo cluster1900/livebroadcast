@@ -1342,3 +1342,9 @@ A: 低观看量自建，高观看量用CDN；压缩码率；预热热门直播�
 **Q: 如何保证在线人数准确？**  
 A: HyperLogLog统计 + 心跳机制 + 定期清理过期用户。
 
+---
+
+## License
+
+This project is licensed under the MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE).
+
