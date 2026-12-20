@@ -1,4 +1,5 @@
 {
+  "license": "MITNC-1.0",
   "dependencies": {
     "@videojs/http-streaming": "^3.17.2"
   }

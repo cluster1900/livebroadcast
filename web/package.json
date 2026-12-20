@@ -1,6 +1,7 @@
 {
   "name": "huya-live-web",
   "version": "1.0.0",
+  "license": "MITNC-1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
